@@ -953,8 +953,8 @@ export const mapApiProdutoToProduct = (
     premium: isYes(product.premium),
     video: product.video || undefined,
     imgs: {
-      thumbnails: thumbnails.slice(0, 6),
-      previews: previews.slice(0, 6),
+      thumbnails: thumbnails.slice(0, 15),
+      previews: previews.slice(0, 15),
     },
   };
 };

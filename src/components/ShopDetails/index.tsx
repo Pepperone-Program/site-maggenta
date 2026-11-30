@@ -238,7 +238,7 @@ const ShopDetails = ({
             </nav>
           </div>
           <div className="mx-auto grid w-full max-w-[1800px] items-start gap-8 px-4 pb-2 sm:px-8 lg:grid-cols-[1.02fr_0.98fr] lg:pb-2 xl:px-3">
-            <div>
+            <div className="min-w-0">
               <div
                 ref={mainImageRef}
                 className="relative flex aspect-[1/0.94] w-full items-center justify-center overflow-hidden rounded-[34px] bg-white p-3 pb-26 shadow-2 sm:p-4 sm:pb-30"
