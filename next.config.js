@@ -58,7 +58,7 @@ const nextConfig = {
       },
       {
         source: "/brindes-para-empresas/premium",
-        destination: `${siteUrl}/brindes-personalizados`,
+        destination: `${siteUrl}/premium`,
         permanent: true,
       },
       {
